@@ -41,6 +41,7 @@ description: "彙集各類部落格平台、Webring 和 RSS 目錄。"
 - [中文独立博客列表](https://list.bloghao.com/)
 - [无聊湾 🥱 The Boring Bay](https://boringbay.com/)
 - [独立个人博客推荐导航](https://github.com/shidenggui/bloghub)
+- [MeetBlog · 中文博客星系](https://meet-blog.buyixiao.xyz/)
 
 ### RSS & Feed Aggregators（RSS 與動態聚合器）
 
@@ -87,6 +88,8 @@ description: "彙集各類部落格平台、Webring 和 RSS 目錄。"
 - [512KB Club](https://512kb.club/)
 - [1MB Club](https://1mb.club/)
 - [BUKMARK.CLUB](https://bukmark.club/)
+- [FlameNet](https://flamenet.io/)
+- [no ai webring](https://baccyflap.com/noai/)
 
 
 ### RSS & Feed Aggregators（RSS 與動態聚合器）

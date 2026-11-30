@@ -5,6 +5,14 @@ description: ""
 
 - [Wiwi.Love 留言簿](https://wiwi.love/)
 
+- [留言 – Pens.me](https://pens.me/hi/)
+
+- [Guestbook · FiboDuck's Pond 費氏鴨的池塘](https://fiboduckspond.com/guestbook/)
+
+- [留言 · CRIVU](https://cbc688.com/guestbook)
+
+- [針線盒 | 羊毛的可愛小窩](https://yomo-kawaii.idv.tw/message/)
+
 - [Guestbook（留言簿）- Tommy's Blog](https://calke.bearblog.dev/guestbook/)
 
 - [左邻 | 只是玩玩 - 今天该把哪颗灯泡扭进脑袋...?](https://1900.live/links/)

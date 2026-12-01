@@ -7,6 +7,8 @@ description: "被 wiwi.love 的熱潮燒到，衝動地做了一個網站"
 
 其實要做這個也不難，只要花一個小時把所有網站點開過一次就可以了🫠
 
+- [读者留言 · 人间结构](https://renjianjiegou.com/guestbook/)
+
 - [Wiwi.Love 留言簿](https://wiwi.love/)
 
 - [留言 – Pens.me](https://pens.me/hi/)

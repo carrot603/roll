@@ -8,7 +8,13 @@ description: ""
 
 聲明：本部落卷卷所收錄之部落卷，不代表本人全然認同其內容或立場。
 
+- [部落滾 - ltlnx 的網誌](https://ltlnx.tw/blogroll.html)
+
+- [部落卷 Blogroll | 伊果的沒人看筆記本](https://igouist.github.io/blogroll/)
+
 - [Blogroll — After 27](https://www.after27.me/blogroll)
+
+- [BLOGROLL : O3noBLOG](https://blog.othree.net/blogroll/)
 
 - [我的讚讚資源清單 - Parker Chang](https://www.parkerchang.life/resource)
 

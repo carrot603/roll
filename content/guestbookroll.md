@@ -40,8 +40,6 @@ description: ""
 
 - [留言板 | Brandon's Blog](https://blog.oopss.top/message)
 
-- [BLOGROLL : O3noBLOG](https://blog.othree.net/blogroll/)
-
 - [友站連結/ 留言 - CHIEN 的技術筆記](https://blog.chien.dev/friend/)
 
 - [留言板 Guestbook | SHUANTT](https://blog.shuantt.com/guestbook)
@@ -69,8 +67,6 @@ description: ""
 - [Guestbook – Hsun's Blog](https://hsun.bearblog.dev/guestbook/)
 
 - [Guestbook – HwH's Blog](https://hwhblog.bearblog.dev/guestbook/)
-
-- [部落卷 Blogroll | 伊果的沒人看筆記本](https://igouist.github.io/blogroll/)
 
 - [留言 - 我的日志](https://ilogs.cn/Guestbook.html)
 

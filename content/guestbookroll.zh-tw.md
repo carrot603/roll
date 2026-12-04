@@ -7,6 +7,12 @@ description: "被 wiwi.love 的熱潮燒到，衝動地做了一個網站"
 
 其實要做這個也不難，只要花一個小時把所有網站點開過一次就可以了🫠
 
+- [遊客留言簿 · 嘰嘰乞乞](https://www.gigigatgat.ca/guestbook/)
+
+- [Guestbook - https://lok.computer](https://guestbooks.meadow.cafe/guestbook/671)
+
+- [guestbook - 鹅玉](https://eyu.at/guestbook.html)
+
 - [读者留言 · 人间结构](https://renjianjiegou.com/guestbook/)
 
 - [Wiwi.Love 留言簿](https://wiwi.love/)

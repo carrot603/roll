@@ -8,6 +8,10 @@ description: ""
 
 聲明：本部落卷卷所收錄之部落卷，不代表本人全然認同其內容或立場。
 
+- [界碑 - 散步中](https://www.yocson.com/about/)
+
+- [Blogroll — Procope](https://procope.co/blogroll)
+
 - [部落滾 - ltlnx 的網誌](https://ltlnx.tw/blogroll.html)
 
 - [部落卷 Blogroll | 伊果的沒人看筆記本](https://igouist.github.io/blogroll/)

@@ -2,6 +2,12 @@
 title: "Guestbook roll"
 description: ""
 ---
+- [遊客留言簿 · 嘰嘰乞乞](https://www.gigigatgat.ca/guestbook/)
+
+- [Guestbook - https://lok.computer](https://guestbooks.meadow.cafe/guestbook/671)
+
+- [guestbook - 鹅玉](https://eyu.at/guestbook.html)
+
 - [读者留言 · 人间结构](https://renjianjiegou.com/guestbook/)
 
 - [Wiwi.Love 留言簿](https://wiwi.love/)

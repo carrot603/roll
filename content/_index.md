@@ -40,6 +40,7 @@ Here is a curated list of indie blog discovery spaces, grouped by language. Here
 - [无聊湾 🥱 The Boring Bay](https://boringbay.com/)
 - [独立个人博客推荐导航](https://github.com/shidenggui/bloghub)
 - [MeetBlog · 中文博客星系](https://meet-blog.buyixiao.xyz/)
+- [万界书简 - 来自不同世界的信](https://ruae.com/)
 
 ### RSS & Feed Aggregators
 
@@ -88,6 +89,11 @@ Here is a curated list of indie blog discovery spaces, grouped by language. Here
 - [BUKMARK.CLUB](https://bukmark.club/)
 - [FlameNet](https://flamenet.io/)
 - [no ai webring](https://baccyflap.com/noai/)
+- [Pixel Area](https://pxlarea.com/)
+- [Rewild the Web](https://rewildtheweb.org/)
+- [I ♥ RSS](https://iheartrss.com/)
+- [Web Writers’ Collective](https://webwriterscollective.com/)
+- [url.town](https://url.town/)
 
 ### RSS & Feed Aggregators
 
@@ -124,3 +130,4 @@ Here is a curated list of indie blog discovery spaces, grouped by language. Here
 - [omg.lol](https://home.omg.lol/)
 - [uses.tech](https://uses.tech/)
 - [W3C Feed Validation Service](https://validator.w3.org/feed/)
+- [Webmention.io](https://webmention.io/)

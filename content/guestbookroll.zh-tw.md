@@ -1,11 +1,13 @@
 ---
 title: "留言卷"
-description: "被 wiwi.love 的熱潮燒到，衝動地做了一個網站"
+description: "匯集設有「訪客留言板（Guestbook）」的個人網站清單。不同於文章底下的單篇評論，留言板是整個網站的玄關與客廳——無論是路過打招呼、交換友站連結，還是單純留下足跡，都能在這裡找到歡迎訪客駐足交流的溫暖站點。"
 ---
 
 被 wiwi.love 的熱潮燒到，衝動地做了一個網站！參考自 [IndiePing 的部落格清單](https://indieping.giveanornot.com/blogs)，歡迎隨時補充。
 
 其實要做這個也不難，只要花一個小時把所有網站點開過一次就可以了🫠
+
+- [誰來我家 | Niugnep 的小窩](https://niugnep.idv.tw/guestbook/)
 
 - [遊客留言簿 · 嘰嘰乞乞](https://www.gigigatgat.ca/guestbook/)
 

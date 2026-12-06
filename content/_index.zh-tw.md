@@ -1,6 +1,6 @@
 ---
 title: "部落卷卷卷！"
-description: "彙集各類部落格平台、Webring 和 RSS 目錄。"
+description: "探索以 IndieWeb 精神打造的個人獨立網站生態，透過 Blogroll 友站連結、Webring 網站串聯、Webmention 跨站互動與 RSS 訂閱，找回不依賴大型社群演算法的自由網路閱讀體驗。"
 ---
 
 這裡整理了各種部落格平台，依語言分類。「平台」指的是目錄、Webring、隨機傳送門、RSS 聚合這類社群。想深入了解收錄原則，可前往[關於](/about)。
@@ -13,6 +13,7 @@ description: "彙集各類部落格平台、Webring 和 RSS 目錄。"
 
 - [BlogBlog.Club 部落部落俱樂部](https://blogblog.club/party/)
 - [BlogsClub - 博客俱乐部](https://www.blogsclub.org/)
+- [6URL — 投资与交易网站导航](https://6url.net/)
 - [FRDLINK](https://www.frdlink.link/)
 - [HeyBlog](https://www.heyblog.net/)
 - [MoreRSS](https://www.morerss.com/zh)

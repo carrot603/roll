@@ -1,6 +1,6 @@
 ---
 title: "部落卷卷"
-description: ""
+description: "「Blogroll 的 Blogroll」——專門收錄並彙整各個獨立部落格所維護的 Blogroll（友站連結清單）。透過觀察站長們親自挑選、推薦的鄰居站點，讓讀者在沒有演算法干預的情況下，順著人與人之間的興趣脈絡展開「網路漫遊（Web Surfing）」。"
 ---
 推薦部落格的清單叫部落卷（Blogroll），而整理部落卷的清單就是「部落卷．卷」（[blogrollroll](https://blogblog.club/blogrollroll)）！
 

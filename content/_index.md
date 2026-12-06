@@ -1,6 +1,6 @@
 ---
 title: "Blogrollrollroll!"
-description: "A collection of indie blog discovery spaces, webrings, and RSS directories."
+description: "Explore the IndieWeb movement through personal blogs, Blogrolls, Webrings, Webmentions, and RSS feeds—reclaiming independent publishing and open cross-site conversations beyond social media algorithms."
 ---
 
 Here is a curated list of indie blog discovery spaces, grouped by language. Here, "spaces" refers to directories, webrings, random site hoppers, and RSS aggregators. To learn more about how sites are listed, visit [About](/about).
@@ -11,6 +11,7 @@ Here is a curated list of indie blog discovery spaces, grouped by language. Here
 
 - [BlogBlog.Club 部落部落俱樂部](https://blogblog.club/party/)
 - [BlogsClub - 博客俱乐部](https://www.blogsclub.org/)
+- [6URL — 投资与交易网站导航](https://6url.net/)
 - [FRDLINK](https://www.frdlink.link/)
 - [HeyBlog](https://www.heyblog.net/)
 - [MoreRSS](https://www.morerss.com/zh)

@@ -1,6 +1,6 @@
 ---
 title: "Blogrollroll"
-description: ""
+description: "A blogroll of blogrolls—an index celebrating personal websites that maintain curated Blogrolls. By exploring the hand-picked neighbors recommended by fellow bloggers, readers can rediscover organic web surfing and serendipitous discovery free from algorithms."
 ---
 - [界碑 - 散步中](https://www.yocson.com/about/)
 

@@ -8,6 +8,8 @@ description: "「Blogroll 的 Blogroll」——專門收錄並彙整各個獨立
 
 聲明：本部落卷卷所收錄之部落卷，不代表本人全然認同其內容或立場。
 
+- [部落卷 | wyatt180.com](https://wyatt180.com/blogroll/)
+
 - [界碑 - 散步中](https://www.yocson.com/about/)
 
 - [Blogroll — Procope](https://procope.co/blogroll)

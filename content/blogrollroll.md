@@ -2,6 +2,8 @@
 title: "Blogrollroll"
 description: "A blogroll of blogrolls—an index celebrating personal websites that maintain curated Blogrolls. By exploring the hand-picked neighbors recommended by fellow bloggers, readers can rediscover organic web surfing and serendipitous discovery free from algorithms."
 ---
+- [部落卷 | wyatt180.com](https://wyatt180.com/blogroll/)
+
 - [界碑 - 散步中](https://www.yocson.com/about/)
 
 - [Blogroll — Procope](https://procope.co/blogroll)

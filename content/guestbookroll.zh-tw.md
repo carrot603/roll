@@ -7,6 +7,8 @@ description: "匯集設有「訪客留言板（Guestbook）」的個人網站清
 
 其實要做這個也不難，只要花一個小時把所有網站點開過一次就可以了🫠
 
+- [留言區 | 雷歐 Revol.C 的部落格](https://revolc.blog/guestbook/)
+
 - [誰來我家 | Niugnep 的小窩](https://niugnep.idv.tw/guestbook/)
 
 - [遊客留言簿 · 嘰嘰乞乞](https://www.gigigatgat.ca/guestbook/)

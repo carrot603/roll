@@ -5,65 +5,6 @@ description: "Explore the IndieWeb movement through personal blogs, Blogrolls, W
 
 Here is a curated list of indie blog discovery spaces, grouped by language. Here, "spaces" refers to directories, webrings, random site hoppers, and RSS aggregators. To learn more about how sites are listed, visit [About](/about).
 
-## Chinese
-
-### Curated Directories
-
-- [BlogBlog.Club 部落部落俱樂部](https://blogblog.club/party/)
-- [BlogsClub - 博客俱乐部](https://www.blogsclub.org/)
-- [6URL — 投资与交易网站导航](https://6url.net/)
-- [FRDLINK](https://www.frdlink.link/)
-- [HeyBlog](https://www.heyblog.net/)
-- [MoreRSS](https://www.morerss.com/zh)
-- [开往](https://www.travellings.cn/)
-- [揪蝉](https://hi.jiuchan.org/)
-- [笔墨迹](https://blogscn.fun/)
-- [博客录](https://boke.lu/)
-- [博客圈](https://bokequan.cn/)
-- [博友圈](https://www.boyouquan.com/home)
-- [博客汇](https://bloghui.com/)
-- [博客集](https://bloginc.cn/)
-- [好站网](https://www.haozhan.wang/)
-- [有个站](https://www.ygz.ink/)
-- [你来啦！](https://nilai.la/)
-- [十年之约](https://www.foreverblog.cn/)
-- [个站商店](https://storeweb.cn/)
-- [博客联盟](https://www.bokelianmeng.com/)
-- [博客星球](https://blogplanet.cn/)
-- [博客中心](https://bokehub.com/home)
-- [博客宇宙](https://links.needhelp.icu/)
-- [博客集市](https://cnb.cool/Blog_Bazaar)
-- [博客雷达](https://rss.nooj.cn/welcome)
-- [若梦博客](https://rmbk.cc/)
-- [博客大联盟](https://bo.ke/)
-- [中文博客琅琊榜](https://github.com/qianguyihao/blog-list)
-- [中文独立博客列表](https://list.bloghao.com/)
-- [无聊湾 🥱 The Boring Bay](https://boringbay.com/)
-- [独立个人博客推荐导航](https://github.com/shidenggui/bloghub)
-- [MeetBlog · 中文博客星系](https://meet-blog.buyixiao.xyz/)
-- [万界书简 - 来自不同世界的信](https://ruae.com/)
-
-### RSS & Feed Aggregators
-
-- [BlogFinder](https://bf.zzxworld.com)
-- [Indi · 中文独立博客](https://indi.blog/)
-- [RSSBlog](https://rssblog.imcbc.cn/)
-- [UTC+8 Times](https://utc8times.elsetech.app)
-
-### Search Engines
-
-- [Nebula Search](https://nebula.quickconnect.qzz.io/)
-
-### Random Discovery
-
-- [WebTeleporter | 独立博客传送门](https://webteleporter.top/about)
-
-### IndieWeb Tools
-
-- [IndiePing](https://indieping.giveanornot.com/)
-- [部落格觀察](https://weblog.tw/)
-
----
 
 ## English
 
@@ -132,3 +73,64 @@ Here is a curated list of indie blog discovery spaces, grouped by language. Here
 - [uses.tech](https://uses.tech/)
 - [W3C Feed Validation Service](https://validator.w3.org/feed/)
 - [Webmention.io](https://webmention.io/)
+
+---
+
+## Chinese
+
+### Curated Directories
+
+- [BlogBlog.Club 部落部落俱樂部](https://blogblog.club/party/)
+- [BlogsClub - 博客俱乐部](https://www.blogsclub.org/)
+- [6URL — 投资与交易网站导航](https://6url.net/)
+- [Amber 琥珀](https://amber.pub/)
+- [FRDLINK](https://www.frdlink.link/)
+- [HeyBlog](https://www.heyblog.net/)
+- [MoreRSS](https://www.morerss.com/zh)
+- [开往](https://www.travellings.cn/)
+- [揪蝉](https://hi.jiuchan.org/)
+- [笔墨迹](https://blogscn.fun/)
+- [博客录](https://boke.lu/)
+- [博客圈](https://bokequan.cn/)
+- [博友圈](https://www.boyouquan.com/home)
+- [博客汇](https://bloghui.com/)
+- [博客集](https://bloginc.cn/)
+- [好站网](https://www.haozhan.wang/)
+- [有个站](https://www.ygz.ink/)
+- [你来啦！](https://nilai.la/)
+- [十年之约](https://www.foreverblog.cn/)
+- [个站商店](https://storeweb.cn/)
+- [博客联盟](https://www.bokelianmeng.com/)
+- [博客星球](https://blogplanet.cn/)
+- [博客中心](https://bokehub.com/home)
+- [博客宇宙](https://links.needhelp.icu/)
+- [博客集市](https://cnb.cool/Blog_Bazaar)
+- [博客雷达](https://rss.nooj.cn/welcome)
+- [若梦博客](https://rmbk.cc/)
+- [博客大联盟](https://bo.ke/)
+- [中文博客琅琊榜](https://github.com/qianguyihao/blog-list)
+- [中文独立博客列表](https://list.bloghao.com/)
+- [无聊湾 🥱 The Boring Bay](https://boringbay.com/)
+- [独立个人博客推荐导航](https://github.com/shidenggui/bloghub)
+- [MeetBlog · 中文博客星系](https://meet-blog.buyixiao.xyz/)
+- [万界书简 - 来自不同世界的信](https://ruae.com/)
+
+### RSS & Feed Aggregators
+
+- [BlogFinder](https://bf.zzxworld.com)
+- [Indi · 中文独立博客](https://indi.blog/)
+- [RSSBlog](https://rssblog.imcbc.cn/)
+- [UTC+8 Times](https://utc8times.elsetech.app)
+
+### Search Engines
+
+- [Nebula Search](https://nebula.quickconnect.qzz.io/)
+
+### Random Discovery
+
+- [WebTeleporter | 独立博客传送门](https://webteleporter.top/about)
+
+### IndieWeb Tools
+
+- [IndiePing](https://indieping.giveanornot.com/)
+- [部落格觀察](https://weblog.tw/)

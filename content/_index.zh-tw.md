@@ -14,6 +14,7 @@ description: "探索以 IndieWeb 精神打造的個人獨立網站生態，透�
 - [BlogBlog.Club 部落部落俱樂部](https://blogblog.club/party/)
 - [BlogsClub - 博客俱乐部](https://www.blogsclub.org/)
 - [6URL — 投资与交易网站导航](https://6url.net/)
+- [Amber 琥珀](https://amber.pub/)
 - [FRDLINK](https://www.frdlink.link/)
 - [HeyBlog](https://www.heyblog.net/)
 - [MoreRSS](https://www.morerss.com/zh)

@@ -2,6 +2,9 @@
 title: "Guestbook roll"
 description: "A curated directory of personal websites featuring dedicated Guestbooks. Unlike post-specific comment sections, a guestbook acts as a site's front porch—a welcoming space to say hello, exchange links, and leave a friendly footprint across the IndieWeb."
 ---
+
+- [留言板 | Vito Lin Space](https://www.vitolinspace.com/guestbook)
+
 - [留言區 | 雷歐 Revol.C 的部落格](https://revolc.blog/guestbook/)
 
 - [誰來我家 | Niugnep 的小窩](https://niugnep.idv.tw/guestbook/)

@@ -41,6 +41,7 @@ description: "探索以 IndieWeb 精神打造的個人獨立網站生態，透�
 - [博客大联盟](https://bo.ke/)
 - [中文博客琅琊榜](https://github.com/qianguyihao/blog-list)
 - [中文独立博客列表](https://list.bloghao.com/)
+- [中文独立博客聚合列表](https://blogroll.online/)
 - [无聊湾 🥱 The Boring Bay](https://boringbay.com/)
 - [独立个人博客推荐导航](https://github.com/shidenggui/bloghub)
 - [MeetBlog · 中文博客星系](https://meet-blog.buyixiao.xyz/)
@@ -98,6 +99,10 @@ description: "探索以 IndieWeb 精神打造的個人獨立網站生態，透�
 - [I ♥ RSS](https://iheartrss.com/)
 - [Web Writers’ Collective](https://webwriterscollective.com/)
 - [url.town](https://url.town/)
+- [little pixel library - hill house](https://hillhouse.neocities.org/cliques/library/)
+- [The /interests Directory](https://chrisburnell.github.io/interests-directory/)
+- [Internet Phone Book](https://internetphonebook.net/index.html)
+- [100 Days To Offload](https://100daystooffload.com/)
 
 ### RSS & Feed Aggregators（RSS 與動態聚合器）
 
